@@ -1,0 +1,5 @@
+FROM rancher/mirrored-library-busybox:1.36.1
+COPY k3s /bin/k3s
+RUN mkdir -p /etc/ssl/certs /run /var/run /tmp && chmod 1777 /tmp && ln -s /bin/k3s /bin/kubectl && ln -s /bin/k3s /bin/crictl && ln -s /bin/k3s /bin/ctr
+ENV PATH=/var/lib/rancher/k3s/data/current/bin:/var/lib/rancher/k3s/data/current/bin/aux:/bin:/usr/bin:/sbin:/usr/sbin
+ENTRYPOINT ["/bin/k3s"]
