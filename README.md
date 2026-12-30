@@ -1,7 +1,7 @@
 # k8s-responder-crash-testing
 
-Exhaustive crash-point testing of automated containment playbooks in Kubernetes, and recovery with effect-embedded records.
-Code and data of the manuscript *When the Responder Crashes: Exhaustive Crash-Point Testing and Effect-Embedded Recovery for Automated Incident Response in Kubernetes* (Mohan Kumar T G, Sanjay H A).
+**CRASH-IR** (Crash-point Recovery Assessment and Safe Handling for Incident Response): a DevSecOps framework for exhaustive crash-point testing of automated containment playbooks in Kubernetes, and recovery with effect-embedded records.
+Code and data of the manuscript *CRASH-IR: A DevSecOps Framework for Crash-Point Testing and Safe Recovery of Automated Incident Response in Kubernetes* (Mohan Kumar T G, Sanjay H A).
 
 A containment playbook of twelve mutating API requests is interrupted at every request with six fault classes
 (`before`, `after`, `lost`, `reject`, `stale`, `stalecrash`) under six recovery strategies
